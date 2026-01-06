@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: url(360495af95653db7f8a53728847c359a979bb20b.png) no-repeat center/cover;
+    height: 100vh;
+}
+header{
+    font-family: "Nosifer", sans-serif;
+
+}
+ul{
+    display: flex;
+    list-style: none;
+}
+li{
+    color: yellow;
+    margin-top: 50px;
+    margin-left: 130px;
+    font-size: 13px;
+}
+nav, :hover :nth-child(2){
+    color: red;
+}
+button{
+    margin-top: 350px;
+    margin-left: 400px;
+    font-size: 30px;
+    padding: 18px;
+    width: 500px;
+    background: linear-gradient( 90deg, #F5C22CF5 0%, #64AA58 25%, #FAFF00 50%,#D92E23 75% );
+    border: black 5px solid;
+    font-family: "Irish Grover", system-ui;
+}
+h2{
+    font-size: 65px;
+    font-family: "Nosifer", sans-serif;
+    margin-left: 270px;
+    color: yellow;
+}
